@@ -1,0 +1,305 @@
+/* ========================
+   Palette de couleurs & Polices
+   ======================== */
+:root {
+    --bleu-fonce: #2b3951;
+    --or: #f0c300;
+    --blanc: #FFFFFF;
+    --gris-clair: #f8f9fa;
+    --bleu-accent: #3b82f6;
+    --bleu-ciel: #87CEEB;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--bleu-fonce);
+    background-color: var(--blanc);
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: var(--bleu-ciel);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* ========================
+   Styles Généraux & Layout
+   ======================== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.bouton {
+    background-color: var(--or);
+    color: var(--bleu-fonce);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.bouton:hover {
+    background-color: var(--bleu-accent);
+    color: var(--blanc);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+nav a {
+    color: var(--bleu-fonce);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--bleu-accent);
+}
+
+/* ========================
+   Styles de la page d'accueil
+   ======================== */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.content-overlay {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 120px 0;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+}
+
+.hero-section .subtitle {
+    font-size: 1.25em;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: #4a5568;
+}
+
+.skills-section {
+    background-color: var(--gris-clair);
+}
+
+.skills-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 50px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.skill-item {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+    border-bottom: 4px solid transparent;
+}
+
+.skill-item:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    border-bottom: 4px solid var(--bleu-accent);
+}
+
+/* Section de crédibilité */
+.credibility-section {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+}
+
+.credibility-section h2 {
+    color: var(--blanc);
+}
+
+.credibility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.credibility-item i {
+    font-size: 3em;
+    color: var(--or);
+    margin-bottom: 15px;
+}
+
+/* ========================
+   Styles de la page "À propos"
+   ======================== */
+.hero-about-section {
+    position: relative; /* Ajouté pour positionner la vidéo */
+    overflow: hidden; /* Ajouté pour cacher le surplus de la vidéo */
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about-video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.about-content-overlay {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 120px 0;
+}
+
+.about-content-overlay h1,
+.about-content-overlay h2,
+.about-content-overlay p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.bio-section {
+    background-color: var(--blanc);
+}
+
+.bio-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+@media (min-width: 768px) {
+    .bio-content {
+        flex-direction: row;
+        text-align: left;
+    }
+}
+
+.image-wrapper {
+    flex-shrink: 0;
+    position: relative;
+    padding: 10px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom right, var(--bleu-accent), var(--or));
+}
+
+.profile-pic {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--blanc);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.text-content {
+    flex-grow: 1;
+}
+
+.engagements-section {
+    background-color: var(--gris-clair);
+    text-align: center;
+}
+
+.engagements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 30px;
+}
+
+.engagement-item {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    border-top: 4px solid var(--bleu-accent);
+}
+
+.engagement-item:hover {
+    transform: translateY(-5px);
+}
+
+.engagement-item i {
+    font-size: 3em;
+    color: var(--bleu-accent);
+    margin-bottom: 15px;
+}
+
+/* Section Témoignages */
+.testimonials-section {
+    background-color: var(--blanc);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: var(--gris-clair);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card .quote {
+    font-style: italic;
+    font-size: 1.1em;
+    color: var(--bleu-fonce);
+    line-height: 1.5;
+}
+
+.testimonial-card .author {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--or);
+    font-size: 1em;
+}
